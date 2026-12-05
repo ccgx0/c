@@ -15,9 +15,9 @@
   body {
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     background:linear-gradient(160deg,#e3f0fb 0%,#d9eaf7 100%);
-    color:var(--text); line-height:1.7;
+    color:var(--text); line-height:1.7; overflow-x:hidden;
   }
-  main { max-width:1000px; margin:0 auto; padding:5rem 1.5rem 4rem; text-align:center; }
+  main { max-width:1000px; margin:0 auto; padding:5rem 1.5rem 4rem; text-align:center; position:relative; z-index:2; }
 
   /* ===== 标题区 ===== */
   h1 {
@@ -28,22 +28,18 @@
     margin-bottom:.6rem;
   }
   .tagline {
-    display:inline-block;
-    font-size:1.1rem; color:#4a6b7d;
+    display:inline-block; font-size:1.1rem; color:#4a6b7d;
     background:#fff; border:1px solid #cfe4f0;
     padding:.45rem 1.4rem; border-radius:999px;
-    box-shadow:0 2px 8px rgba(75,181,212,.12);
-    margin-bottom:2.6rem;
+    box-shadow:0 2px 8px rgba(75,181,212,.12); margin-bottom:2.6rem;
   }
 
   /* ===== 通用绿框 ===== */
   .card {
     margin-bottom:2.2rem; text-align:left;
-    background:var(--green-light);
-    border:1px solid #c6e8cf; border-radius:18px;
-    padding:2.4rem 2.6rem;
-    box-shadow:0 6px 24px rgba(59,179,107,.10);
-    position:relative; overflow:hidden;
+    background:var(--green-light); border:1px solid #c6e8cf; border-radius:18px;
+    padding:2.4rem 2.6rem; box-shadow:0 6px 24px rgba(59,179,107,.10);
+    position:relative; overflow:hidden; z-index:2;
     transition:transform .35s ease, box-shadow .35s ease;
   }
   .card::before{
@@ -67,12 +63,10 @@
     flex:1 1 calc(50% - .5rem); width:calc(50% - .5rem); min-width:140px;
     border-radius:12px; object-fit:cover; aspect-ratio:16/9;
     border:1px solid #d8eadd; background:#fff;
-    transition:transform .3s ease, box-shadow .3s ease;
-    cursor:pointer;
+    transition:transform .3s ease, box-shadow .3s ease; cursor:pointer;
   }
   .img-row img:hover, .img-extra img:hover {
-    transform:translateY(-4px) scale(1.015);
-    box-shadow:0 10px 26px rgba(47,154,91,.22);
+    transform:translateY(-4px) scale(1.015); box-shadow:0 10px 26px rgba(47,154,91,.22);
   }
 
   /* ===== 按钮 ===== */
@@ -93,7 +87,7 @@
 
   footer {
     text-align:center; padding:2rem; color:#7a8a99; font-size:.9rem;
-    border-top:1px dashed #cfe0ef; margin-top:2rem;
+    border-top:1px dashed #cfe0ef; margin-top:2rem; position:relative; z-index:2;
   }
   footer i { color:#ffb347; }
 
@@ -111,16 +105,14 @@
 </style>
 </head>
 <body>
-
 <main id="home">
-
   <!-- 🐾 顶部欢迎绿框 -->
   <div class="card reveal" style="background:linear-gradient(135deg,#eefaf0,#dcf3e6);">
     <h2><i class="fas fa-cat" style="color:#ffb347;"></i>欢迎来到 CC game！</h2>
     <p>
       这里是 <b>猫c谷</b>（11 岁 · 野生独立游戏制作人 🎮）的游戏小站～<br>
       目前有两款自己搓出来的游戏：<b>《猫灵星物语》</b> 和 <b>《两角洲行动》</b>。
-      游戏还嫩，难免有 bug，求大家包容~作者给您跪下啦！！！<br>
+      游戏还嫩，难免有 bug，求大家包容~作者给您跪下啦！！！（注：未经允许，严禁抄袭！）<br>
       <span style="font-size:.92rem;color:#6b7d6c;">👇 往下滑，挑一个开玩吧！</span>
     </p>
   </div>
@@ -131,10 +123,13 @@
   <!-- 猫灵星物语 -->
   <section class="card reveal" id="about">
     <h2><i class="fas fa-cube"></i>---猫灵星物语---</h2>
-    <p>一款简单的3D沙盒游戏，有些bug，请大家多多原谅！键位：wasd移动，R打开背包，0~9切换物品栏，空格跳</p>
+    <p>一款简单的3D沙盒游戏，出生在一个空岛，在岛上建房，发展！键位：wasd移动，R打开背包，0~9切换物品栏，空格跳</p>
     <div class="img-row">
-      <img src="https://via.placeholder.com/400x225?text=猫灵星物语+截图1" alt="截图1">
-      <img src="https://via.placeholder.com/400x225?text=猫灵星物语+截图2" alt="截图2">，
+	  <img src="https://i.ibb.co/JR11SGr2/2026-10-06-101719.png" alt="屏幕截图 2026 10 06 101719" border="0">
+      //<img src="https://via.placeholder.com/400x225?text=猫灵星物语+截图1" alt="截图1">
+	  <img src="https://i.ibb.co/zTCQzpy5/2026-10-06-104025.png" alt="屏幕截图 2026 10 06 104025" border="0">
+      //<img src="https://via.placeholder.com/400x225?text=猫灵星物语+截图2" alt="截图2">
+      <!-- ✅ 第3、4张改成超宽横幅尺寸 -->
       <img src="https://via.placeholder.com/400x225?text=猫灵星物语+截图3" alt="截图3">
       <img src="https://via.placeholder.com/400x225?text=猫灵星物语+截图4" alt="截图4">
     </div>
@@ -148,11 +143,10 @@
     </div>
   </section>
 
-  <!-- 两角洲行动（按钮上方新增 2 张图） -->
+  <!-- 两角洲行动 -->
   <section class="card reveal" id="about-copy">
     <h2><i class="fas fa-crosshairs"></i>---两角洲行动---</h2>
-    <p>一款简单的3D枪战游戏，有些bug，请大家多多原谅！键位：wasd移动，shift切枪</p>
-    <!-- ✅ 新增：按钮上方 2 张图 -->
+    <p>一款简单的3D枪战游戏，以白，橙两色为地图主体，击败6个敌人即胜利！键位：wasd移动，shift切枪</p>
     <div class="img-row">
       <img src="https://via.placeholder.com/400x225?text=两角洲行动+截图1" alt="两角洲行动截图1">
       <img src="https://via.placeholder.com/400x225?text=两角洲行动+截图2" alt="两角洲行动截图2">
@@ -175,7 +169,7 @@
       <li>B站up主：星露stuio！是他教我UE的！</li>
       <li>王三鸡&amp;俞豪哥，为我们的游戏找bug,提建议！！</li>
       <li>最后！屏幕前的你！！！你们的支持就是我继续做下去的动力！</li>
-	<li>但愿你们喜欢我的游戏！</li>
+      <li>玩得开心！</li>
     </ol>
   </div>
 
@@ -183,7 +177,6 @@
 </main>
 
 <script>
-// 下载按钮（保持原逻辑）
 document.querySelectorAll('.download-btn').forEach(function(btn){
   btn.addEventListener('click',function(){
     var blob=new Blob(['cat'],{type:'text/plain;charset=utf-8'});
@@ -194,14 +187,10 @@ document.querySelectorAll('.download-btn').forEach(function(btn){
     document.body.removeChild(a); URL.revokeObjectURL(url);
   });
 });
-
-// 滚动淡入动画
 var items=document.querySelectorAll('.reveal');
 function check(){
   var h=window.innerHeight;
-  items.forEach(function(el){
-    if(el.getBoundingClientRect().top < h*0.88) el.classList.add('show');
-  });
+  items.forEach(function(el){ if(el.getBoundingClientRect().top < h*0.88) el.classList.add('show'); });
 }
 check(); window.addEventListener('scroll',check);
 </script>
